@@ -1,0 +1,7 @@
+ELWAHA Legal v1.2 – Python 3.8 dependency compatibility fix
+
+- Fixed SpeechRecognition from 3.14.3 to 3.10.4.
+- The 3.14.3 release is not available for the Python 3.8 interpreter shown in the user's build log.
+- Kept PySide6 6.5.3 and sounddevice 0.4.6 unchanged.
+- Build verification now prints installed PySide6, SpeechRecognition, and sounddevice versions.
+- No application database, schema, database path, or documents path changes.

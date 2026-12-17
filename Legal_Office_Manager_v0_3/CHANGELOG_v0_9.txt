@@ -1,0 +1,11 @@
+ELWAHA Legal v0.9 – Modern Client Workspace & Windows Identity
+
+- Rebuilt the client profile window with a premium dark-blue/gold hero header.
+- Replaced plain tabs with modern icon tabs, count labels, selected-state indicator and improved spacing.
+- Improved table row height, alternating rows, selection and column headers.
+- Improved notes panel and close action styling.
+- Added new multi-resolution ELWAHA Legal ICO for application/window/taskbar identity.
+- Added Windows AppUserModelID and executable version metadata for consistent taskbar/EXE identity.
+- Database schema, DB path, documents path and existing CRUD workflows unchanged.
+
+Validation: Python syntax compilation and ZIP integrity tested. GUI and Windows EXE build require testing on Windows.

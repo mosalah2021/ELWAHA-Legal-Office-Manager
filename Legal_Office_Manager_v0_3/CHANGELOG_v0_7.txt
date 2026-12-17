@@ -1,0 +1,11 @@
+ELWAHA Legal v0.7 — ELWAHA Brand Integration
+
+- Adopted ELWAHA Technology as the parent brand and ELWAHA Legal as the product name.
+- Replaced the application icon with an original navy-and-gold legal shield identity.
+- Applied the ELWAHA navy / muted-gold visual palette across the existing interface.
+- Updated the Windows executable name to ELWAHA Legal.exe and configured its icon.
+- Reduced the central legal watermark footprint to give workspace content more clarity.
+- Preserved APP_TITLE, SQLite database location, document folder, schema, and existing workflows.
+
+Validation: Python syntax compilation and archive integrity checks performed.
+The Windows GUI and EXE build still require runtime testing on Windows.

@@ -1,0 +1,4 @@
+ELWAHA Legal v1.4
+- Added targeted runtime diagnostics for each audio dependency.
+- Added explicit PyInstaller collection of PortAudio support package and audio dependencies.
+- Preserved existing data locations and database schema.

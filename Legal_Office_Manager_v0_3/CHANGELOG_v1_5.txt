@@ -1,0 +1,19 @@
+ELWAHA Legal v1.5 – Voice, Appearance & Client Sorting
+
+- Added adaptive microphone capture with speech-start detection, short pre-roll, and automatic stop after silence.
+- Reduced unnecessary silence sent to online Arabic speech recognition; capture window is up to 12 seconds.
+- Added a persistent global assistant button above the workspace so it remains available while switching every main section.
+- Added appearance settings: light/dark theme, font family, font size, and text color; settings persist across restarts.
+- Updated the legal-tech watermark background for dark mode.
+- Client list now displays the first linked case number and sorts clients by numeric case number, with clients without cases at the end.
+- Recent clients dashboard table also includes case number.
+- Preserved the existing SQLite database path and schema.
+
+Notes:
+- Arabic speech recognition still uses Google's online recognition service and requires internet access.
+- Actual microphone quality and recognition accuracy must be tested on the target Windows PC and microphone.
+
+
+v1.5.1 - Paint rendering hotfix
+- Added the missing QRadialGradient import used by the main background paint event.
+- Fixes repeated NameError and QPaintDevice/QBackingStore painting errors on startup.
