@@ -1,0 +1,15 @@
+ELWAHA Legal v1.0 - Client Documents & Arabic Voice Assistant
+
+- Added open-document action in the client's Documents tab.
+- Double-clicking a document opens it with the Windows default application.
+- Added an explicit action to open the document's containing folder.
+- Added a global Arabic voice assistant button in the page header.
+- Added supported navigation commands for clients, cases, sessions, documents, powers, and finance.
+- Added client-name matching for commands such as: "افتح ملف الموكل محمد".
+- Replaced the Vosk external model requirement with SpeechRecognition online Arabic recognition.
+- Audio capture lasts up to six seconds; user consent is requested before sending audio to Google's speech recognition service.
+- No external Arabic model folder or downloaded model files are required.
+- Speech recognition requires an internet connection, a working microphone, and permission to send the captured audio to Google.
+- Database schema, database path, and documents directory are unchanged.
+
+Validation: Python compilation and ZIP integrity checks. Windows GUI execution and EXE build still require testing on Windows.

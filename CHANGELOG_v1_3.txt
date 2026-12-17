@@ -1,0 +1,11 @@
+ELWAHA Legal v1.3 – Audio capture repair and workspace navigation
+
+- Reworked microphone discovery and input-device validation.
+- Probe supported microphone sample rates instead of forcing 16 kHz.
+- Added clearer errors for missing microphones, low input level, recognition failures, and network errors.
+- Added an explicit NumPy pin compatible with Python 3.8 for audio-buffer handling.
+- Replaced the main stacked-page area with a movable, labeled tabbed workspace while preserving existing section pages and database logic.
+- Corrected the voice-dictation tooltip: Arabic recognition uses Google's online service and requires internet access.
+- Database schema, database location, documents location, and existing CRUD operations were not intentionally changed.
+
+Validation: Python syntax compilation and archive integrity checks passed. Physical microphone, Google recognition, and Windows EXE runtime tests still require a Windows test machine with a microphone and internet access.

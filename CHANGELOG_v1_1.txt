@@ -1,0 +1,13 @@
+ELWAHA Legal v1.1 - Build Repair & UI Refresh
+
+- Fixed build workflow: install requirements.txt into the same virtual environment used by PyInstaller.
+- Added pre-build checks for 64-bit Python 3.8-3.11 and imports of PySide6, shiboken6, sounddevice, and SpeechRecognition.
+- Added the assets folder to the PyInstaller one-file bundle.
+- Added explicit PySide6 and shiboken6 collection and speech package hidden imports.
+- Retained one-file EXE output and ELWAHA Legal ICO on the executable.
+- Added runtime asset resolution compatible with PyInstaller one-file extraction.
+- Refreshed application-wide typography, contrast, buttons, navigation, fields, tables, and dashboard metric cards.
+- Removed stray Python 3.13 bytecode from the source package.
+- Database schema, DB path, and documents path remain unchanged.
+
+Validation: Python syntax compilation and ZIP integrity. Windows GUI and EXE execution must be tested on the target Windows machine.

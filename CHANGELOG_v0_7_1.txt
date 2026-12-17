@@ -1,0 +1,5 @@
+ELWAHA Legal v0.7.1 - Startup Hotfix
+- Fixed QShortcut import: PySide6.QtGui is the correct module in Qt 6.
+- Removed QShortcut from the PySide6.QtWidgets import list.
+- Preserved application behavior, database schema, database path, and documents path.
+- No database migration or data conversion is performed.

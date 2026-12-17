@@ -1,0 +1,18 @@
+ELWAHA Legal v0.8 - Glass UI & Client 360 Profile
+
+Implemented:
+- Modern translucent/glass-inspired surfaces for buttons, fields, tables and sidebar.
+- Reduced central legal watermark opacity to improve readability.
+- Corrected and clarified sidebar collapse/expand labels and tooltips.
+- Added Client 360 profile dialog showing cases, sessions, powers, documents, finance entries and notes.
+- Clicking the client-name cell opens the unified client profile; double-clicking elsewhere in the client row also opens it.
+- Existing SQLite schema, DB path, document folder and CRUD flows are preserved.
+
+Validation:
+- Python syntax compilation passed.
+- ZIP integrity checked after packaging.
+- Qt runtime and Windows EXE build were not available for end-to-end validation in this environment.
+
+Voice:
+- Existing offline Arabic dictation remains in the client/record forms and requires Vosk, sounddevice and the Arabic Vosk model folder.
+- Full application voice-command navigation is not included in this build; it is a separate next implementation step so commands can be confirmed before destructive actions.
